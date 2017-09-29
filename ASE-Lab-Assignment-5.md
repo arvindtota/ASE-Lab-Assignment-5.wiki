@@ -27,11 +27,11 @@
 
 ![](https://github.com/arvindtota/ASE-Lab-Assignment-5/blob/master/Documentation/three.jpeg)
 
-Similarly for the below image we can observe that the clarifai app clearly shows the elements like the street, blur, car, transportation system, car, travel etc.
+### Similarly for the below image we can observe that the clarifai app clearly shows the elements like the street, blur, car, transportation system, car, travel etc.
 
 ![](https://github.com/arvindtota/ASE-Lab-Assignment-5/blob/master/Documentation/five.jpeg)
 
-Lastly, clarify api also shows the elements like funny, animal, winter etc, which can be seen from the below image.
+### Lastly, clarify api also shows the elements like funny, animal, winter etc, which can be seen from the below image.
 
 ![](https://github.com/arvindtota/ASE-Lab-Assignment-5/blob/master/Documentation/six.jpeg)
 
